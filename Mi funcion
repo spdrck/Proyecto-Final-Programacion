@@ -1,0 +1,2 @@
+nombre = input("cual es tu nombre?: ")
+x = int(input("Del 1 al 10, ¿como te sientes?:"))
